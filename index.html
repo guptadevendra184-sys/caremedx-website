@@ -250,6 +250,22 @@ h1 em{color:#12c7b0}
 .whatsapp-float,.btn-whatsapp{background:#15945b;color:#fff}
 @media(max-width:600px){.trust-item{border-bottom-color:rgba(255,255,255,.14)}}
 
+
+
+/* Offer photo caption overlap fix and subtle interaction polish */
+.photo-caption{right:auto;width:52%;max-width:calc(100% - 175px);z-index:2}
+.photo-caption b{max-width:100%;font-size:clamp(20px,2.2vw,27px)}
+.offer-photo-main{isolation:isolate}
+.offer-photo-small{z-index:3;box-shadow:0 16px 38px rgba(0,0,0,.28);transition:transform .3s ease,box-shadow .3s ease}
+.offer-photo-main img,.offer-photo-small img{transition:transform .65s ease}
+.offer-visual:hover .offer-photo-main img{transform:scale(1.035)}
+.offer-visual:hover .offer-photo-small{transform:translateY(-5px) rotate(-1deg);box-shadow:0 22px 44px rgba(0,0,0,.34)}
+.visual-stamp{transition:transform .3s ease}
+.offer-visual:hover .visual-stamp{transform:rotate(3deg) scale(1.04)}
+.offer-perk{transition:transform .22s ease}
+.offer-perk:hover{transform:translateX(5px)}
+@media(max-width:800px){.photo-caption{width:52%;max-width:calc(100% - 145px);bottom:22px}.photo-caption b{font-size:20px}}
+@media(max-width:600px){.photo-caption{width:52%;max-width:calc(100% - 125px);left:16px;bottom:15px}.photo-caption span{font-size:8px;letter-spacing:1.2px}.photo-caption b{font-size:17px;line-height:1.16}}
 </style>
 </head>
 <body>
