@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -21,7 +20,7 @@ h1{font-size:65px;line-height:1.08;margin:20px 0;letter-spacing:-2px}
 h1 span{color:#0b9b91}
 p{color:#607481}
 .hero p{font-size:18px}
-.btn{display:inline-block;background:#102b3a;color:white;text-decoration:none;padding:14px 24px;border-radius:30px;margin-top:25px}
+.btn{display:inline-block;background:#102b3a;color:white;text-decoration:none;padding:14px 24px;border-radius:30px;margin-top:25px;border:0;cursor:pointer;font-size:15px}
 .art{width:340px;height:340px;border-radius:50%;background:linear-gradient(135deg,#dff5f0,#bce9e1);display:grid;place-items:center;flex-shrink:0}
 .cross{font-size:170px;color:#0b9b91;font-weight:300}
 section{padding:70px 22px}
@@ -36,44 +35,50 @@ h2{font-size:38px;margin:12px 0 30px}
 .about{background:#102b3a;color:white;border-radius:25px;padding:40px}
 .about p{color:#c2d0d6}
 .contact{background:#dff5f0;border-radius:25px;padding:40px}
+.enquiry-form{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+.field{display:flex;flex-direction:column;gap:7px}
+.field.full{grid-column:1/-1}
+.field label{font-weight:700;font-size:14px;color:#244454}
+.field input,.field select{width:100%;padding:13px 14px;border:1px solid #c8d9d7;border-radius:10px;background:white;color:#102b3a;font:inherit}
+.field input:focus,.field select:focus{outline:2px solid #0b9b91;border-color:#0b9b91}
+.form-note{font-size:13px;margin-top:14px;color:#526875}
+#formStatus{margin-top:16px;font-weight:700;color:#0b766e}
 footer{padding:35px 22px;max-width:1050px;margin:auto;font-size:13px;color:#607481}
 @media(max-width:700px){
 nav{display:none}.hero{padding:55px 22px;display:block}
 h1{font-size:51px}.art{width:230px;height:230px;margin:45px auto 0}
 .cross{font-size:120px}.cards{grid-template-columns:1fr}
 h2{font-size:31px}.about,.contact{padding:27px}
+.enquiry-form{grid-template-columns:1fr}
 }
 </style>
 </head>
 <body>
 <header>
 <div class="logo"><b>+</b>CareMed<span>X</span></div>
-<nav><a href="#about">About</a><a href="#services">Our Approach</a><a href="#contact">Contact</a></nav>
+<nav><a href="#about">About</a><a href="#services">Our Approach</a><a href="#contact">Enquiry</a></nav>
 </header>
-
 <main>
 <div class="hero">
 <div class="hero-text">
 <div class="tag">CARE THAT COMES CLOSER</div>
 <h1>Healthcare,<br><span>with care.</span></h1>
 <p>A thoughtful way to access pharmacy support in Dehradun — built around trust, clear communication and dependable service.</p>
-<a class="btn" href="#contact">Connect with us →</a>
+<a class="btn" href="#contact">Raise an Enquiry →</a>
 </div>
 <div class="art"><div class="cross">+</div></div>
 </div>
-
 <section class="white" id="services">
 <div class="inner">
 <div class="tag">A SIMPLER EXPERIENCE</div>
 <h2>Thoughtful support at every step.</h2>
 <div class="cards">
-<div class="card"><div class="number">01 / CONNECT</div><h3>Reach out</h3><p>Contact our team to ask about service availability and next steps.</p></div>
+<div class="card"><div class="number">01 / CONNECT</div><h3>Raise an enquiry</h3><p>Share your contact details and our team will get back to you.</p></div>
 <div class="card"><div class="number">02 / REVIEW</div><h3>Careful review</h3><p>Medicine-related requests follow the appropriate licensed pharmacy process.</p></div>
-<div class="card"><div class="number">03 / SUPPORT</div><h3>Delivery coordination</h3><p>Where available and legally permitted, delivery arrangements are confirmed with you.</p></div>
+<div class="card"><div class="number">03 / SUPPORT</div><h3>Personal assistance</h3><p>Our team will discuss availability and suitable next steps with you.</p></div>
 </div>
 </div>
 </section>
-
 <section id="about">
 <div class="inner about">
 <div class="tag">ROOTED IN EXPERIENCE</div>
@@ -81,7 +86,6 @@ h2{font-size:31px}.about,.contact{padding:27px}
 <p>CareMedX is a new healthcare service initiative informed by decades of family pharmacy experience in Dehradun. Our focus is to make access more convenient while keeping care, responsibility and trust at the centre.</p>
 </div>
 </section>
-
 <section class="white">
 <div class="inner">
 <div class="tag">OUR STARTING POINT</div>
@@ -89,19 +93,53 @@ h2{font-size:31px}.about,.contact{padding:27px}
 <p>Service availability and delivery coverage are confirmed individually. Please contact us before relying on any delivery arrangement.</p>
 </div>
 </section>
-
 <section id="contact">
 <div class="inner contact">
-<h2>Let's connect.</h2>
-<p>CareMedX contact details will be published soon.</p>
+<div class="tag">WE'RE HERE TO HELP</div>
+<h2>Raise an enquiry.</h2>
+<p>Fill in the form below. Our team will contact you to discuss your enquiry.</p>
+<form class="enquiry-form" id="enquiryForm" method="POST" action="https://script.google.com/macros/s/AKfycbxGv7rJ5r1fCM6G60HO8BWN-yYVRG2VFK-nYZmsSEnl_q81hatrRMy2DauFHnF6qpev/exec" target="submitFrame">
+<div class="field"><label for="name">Full Name *</label><input id="name" name="name" type="text" maxlength="80" autocomplete="name" required></div>
+<div class="field"><label for="mobile">Mobile Number *</label><input id="mobile" name="mobile" type="tel" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="10-digit mobile number" autocomplete="tel-national" required></div>
+<div class="field"><label for="area">Area *</label><input id="area" name="area" type="text" maxlength="80" required></div>
+<div class="field"><label for="pincode">Pincode *</label><input id="pincode" name="pincode" type="text" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" required></div>
+<div class="field"><label for="category">Enquiry Category *</label><select id="category" name="category" required><option value="">Select a category</option><option>Medicine Availability Enquiry</option><option>Prescription-related Enquiry</option><option>Delivery Enquiry</option><option>General Healthcare Enquiry</option><option>Other</option></select></div>
+<div class="field"><label for="callback">Preferred Callback Time (optional)</label><select id="callback" name="callback"><option value="">No preference</option><option>9 AM – 12 PM</option><option>12 PM – 3 PM</option><option>3 PM – 6 PM</option><option>6 PM – 8 PM</option></select></div>
+<div class="field full"><button class="btn" id="submitButton" type="submit">Submit Enquiry</button></div>
+</form>
+<iframe name="submitFrame" id="submitFrame" title="Enquiry submission" style="display:none"></iframe>
+<p class="form-note">Please do not enter medical history, diagnoses, medicine lists or upload prescriptions through this form. Submitting this form allows CareMedX to contact you about this enquiry; it does not sign you up for marketing messages.</p>
+<p id="formStatus" role="status" aria-live="polite"></p>
 </div>
 </section>
 </main>
-
 <footer>
 <div class="logo">CareMed<span>X</span></div>
 <p style="margin-top:12px">This website provides general service information only. It does not offer medical advice, medicine recommendations or online medicine sales. Any medicine supply is subject to applicable law, prescription requirements and licensed pharmacy review.</p>
 <p style="margin-top:18px">© 2026 CareMedX. All rights reserved.</p>
 </footer>
+<script>
+(function(){
+ const form=document.getElementById('enquiryForm');
+ const frame=document.getElementById('submitFrame');
+ const status=document.getElementById('formStatus');
+ const button=document.getElementById('submitButton');
+ let submitted=false;
+ form.addEventListener('submit',function(){
+   submitted=true;
+   button.disabled=true;
+   button.textContent='Submitting…';
+   status.textContent='Submitting your enquiry…';
+ });
+ frame.addEventListener('load',function(){
+   if(!submitted) return;
+   status.textContent='Thank you. Your enquiry has been submitted. Our team will contact you shortly.';
+   form.reset();
+   button.disabled=false;
+   button.textContent='Submit Enquiry';
+   submitted=false;
+ });
+})();
+</script>
 </body>
 </html>
