@@ -177,6 +177,19 @@ details p{color:#657880;font-size:14px;padding-top:12px}
 .trust-icon{width:40px;height:40px;flex:0 0 40px;border-radius:13px;background:#e1faf4;color:#078d81;display:grid;place-items:center;font-size:19px;font-weight:900}
 @media(max-width:600px){.trust-grid{grid-template-columns:1fr;gap:0;padding:10px 0}.trust-item{justify-content:flex-start;border-right:0;border-bottom:1px solid #e7efed;padding:12px 8px}.trust-item:last-child{border-bottom:0}}
 
+
+/* Brand experience strip — coordinated with the hero */
+.trust-strip{background:linear-gradient(105deg,#071d2b 0%,#0b3040 58%,#0b3b43 100%);color:#fff;border-top:1px solid rgba(18,199,176,.24);border-bottom:1px solid rgba(18,199,176,.2);position:relative;overflow:hidden}
+.trust-strip:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 0%,rgba(18,199,176,.12),transparent 65%);pointer-events:none}
+.trust-grid{position:relative;z-index:1;display:grid;grid-template-columns:repeat(3,1fr);padding:23px 0;gap:18px}
+.trust-item{display:flex;align-items:center;justify-content:center;gap:13px;color:#fff;font-size:12px;font-weight:700;padding:9px 16px;border-right:1px solid rgba(255,255,255,.13)}
+.trust-item:last-child{border-right:0}
+.trust-item>span:last-child{display:block}
+.trust-item b{display:block;font-size:11px;letter-spacing:.75px;color:#e9fffb}
+.trust-item small{display:block;color:#a8c2c7;font-size:11px;font-weight:500;margin-top:3px}
+.trust-icon{width:41px;height:41px;flex:0 0 41px;border-radius:14px;background:rgba(18,199,176,.14);border:1px solid rgba(18,199,176,.23);color:#4ce2cd;display:grid;place-items:center;font-size:19px;font-weight:900}
+@media(max-width:600px){.trust-grid{grid-template-columns:1fr;gap:0;padding:10px 0}.trust-item{justify-content:flex-start;border-right:0;border-bottom:1px solid rgba(255,255,255,.12);padding:12px 8px}.trust-item:last-child{border-bottom:0}}
+
 </style>
 </head>
 <body>
@@ -207,10 +220,10 @@ details p{color:#657880;font-size:14px;padding-top:12px}
    </div>
   </div>
  </section>
- <section class="trust-strip" aria-label="CareMedX service highlights"><div class="container trust-grid">
-  <div class="trust-item"><span class="trust-icon">%</span><span><b>12% MINIMUM DISCOUNT*</b><small>On eligible medicines</small></span></div>
-  <div class="trust-item"><span class="trust-icon">⌂</span><span><b>FREE HOME DELIVERY*</b><small>On qualifying order values</small></span></div>
-  <div class="trust-item"><span class="trust-icon">↗</span><span><b>QUICK LOCAL SERVICE</b><small>Delivery subject to availability</small></span></div>
+ <section class="trust-strip" aria-label="The CareMedX experience"><div class="container trust-grid">
+  <div class="trust-item"><span class="trust-icon">♡</span><span><b>A REAL TEAM, HERE TO HELP</b><small>Friendly, personal pharmacy support</small></span></div>
+  <div class="trust-item"><span class="trust-icon">✦</span><span><b>NO CONFUSING STEPS</b><small>A simple way to raise an enquiry</small></span></div>
+  <div class="trust-item"><span class="trust-icon">⌖</span><span><b>ROOTED IN DEHRADUN</b><small>Local understanding, thoughtful care</small></span></div>
  </div></section>
 
  <section class="offers">
