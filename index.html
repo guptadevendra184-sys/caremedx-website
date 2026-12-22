@@ -120,6 +120,51 @@ details p{color:#657880;font-size:14px;padding-top:12px}
 @media(max-width:800px){.offers-grid{grid-template-columns:1fr}.offer-photos{grid-template-columns:1fr 1fr;grid-template-rows:1fr;min-height:220px}.offer-photo{min-height:220px}.hero-grid{grid-template-columns:1fr;padding-top:62px;gap:20px}.hero-visual{min-height:300px}.orbit{width:290px}.health-symbol{width:125px;height:125px;font-size:100px}.chip-one{left:5%}.chip-two{right:2%}.legacy-grid,.contact-grid{grid-template-columns:1fr}.coverage-box{align-items:flex-start;flex-direction:column}.nav-links{gap:14px}.nav-links a{font-size:12px}.nav-cta{display:none}}
 @media(max-width:600px){.nav-call{font-size:11px}.offers{padding:55px 0}.offer-copy{padding:24px}.offer-photos{grid-template-columns:1fr;grid-template-rows:190px 190px;min-height:0}.offer-photo{min-height:190px}.container{width:min(100% - 32px,1160px)}.nav-wrap{height:68px}.brand{font-size:21px}.brand-mark{width:31px;height:31px}.nav-links a:not(:last-child){display:none}.hero-grid{min-height:0;padding-top:58px;padding-bottom:40px}h1{font-size:54px;letter-spacing:-3px}.hero-copy{font-size:15px}.hero-visual{min-height:275px}.orbit{width:255px}.float-chip{font-size:10px;padding:9px 12px}.chip-one{top:22px}.chip-two{bottom:35px}.trust-grid{grid-template-columns:1fr;padding:17px 0;gap:12px}.trust-item{justify-content:flex-start}.section{padding:68px 0}.services-grid,.process-grid,.faq-list{grid-template-columns:1fr}.service-card{min-height:0}.legacy-grid{gap:28px}.coverage-box{padding:27px}.coverage-box h2{font-size:31px}.contact-card{padding:22px}.enquiry-form{grid-template-columns:1fr}.field.full{grid-column:auto}.footer-top,.footer-bottom{align-items:flex-start;flex-direction:column}.whatsapp-float{right:13px;bottom:13px;padding:12px 15px}.hero-actions .btn{width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+/* CareMedX premium value section */
+.offers{position:relative;overflow:hidden;padding:86px 0 94px;background:radial-gradient(circle at 84% 18%,rgba(18,199,176,.19),transparent 28%),linear-gradient(135deg,#061b29 0%,#0a2c3b 58%,#0b3b43 100%);color:#fff}
+.offers:before{content:"";position:absolute;width:620px;height:620px;border:1px solid rgba(18,199,176,.13);border-radius:50%;right:-260px;top:-290px;box-shadow:0 0 0 45px rgba(18,199,176,.025),0 0 0 90px rgba(18,199,176,.02)}
+.offers .container{position:relative;z-index:1}
+.offers-topline{display:flex;justify-content:space-between;gap:20px;color:#83a6ad;font-size:10px;font-weight:900;letter-spacing:2px;padding-bottom:19px;border-bottom:1px solid rgba(255,255,255,.12)}
+.offers-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:55px;align-items:center;padding-top:42px}
+.offer-copy{background:none;border:0;border-radius:0;padding:0;max-width:560px}
+.offer-kicker{display:flex;align-items:center;gap:9px;color:#4ce2cd;font-size:11px;font-weight:900;letter-spacing:2px}
+.spark{font-size:19px}
+.offer-copy h2{font:900 clamp(42px,5vw,64px)/1.02 Manrope,sans-serif;letter-spacing:-3px;margin:18px 0;color:#fff}
+.offer-copy h2 em{font-style:normal;color:#48e0c9}
+.offer-lead{color:#b8cdd1;font-size:15px;max-width:480px;line-height:1.8}
+.discount-hero{display:flex;align-items:center;gap:18px;margin:25px 0 24px;padding:15px 22px;border:1px solid rgba(72,224,201,.32);border-radius:19px;background:linear-gradient(100deg,rgba(18,199,176,.17),rgba(255,255,255,.035));width:max-content;max-width:100%}
+.discount-hero strong{font:900 76px/.9 Manrope,sans-serif;letter-spacing:-5px;color:#54ead2}
+.discount-hero sup{font-size:36px;letter-spacing:-2px;vertical-align:top}
+.discount-hero span{font-size:10px;line-height:1.55;letter-spacing:1.3px;color:#b5d1d2;font-weight:700}
+.discount-hero span b{font-size:12px;color:#fff}
+.offer-perks{display:grid;gap:14px;margin:24px 0}
+.offer-perk{display:flex;align-items:center;gap:13px}
+.perk-icon{width:39px;height:39px;border-radius:13px;background:rgba(72,224,201,.13);border:1px solid rgba(72,224,201,.18);color:#51e5ce;display:grid;place-items:center;font-size:20px;flex:0 0 39px}
+.offer-perk b{display:block;font-size:12px;letter-spacing:.8px;color:#fff}
+.offer-perk small{display:block;color:#9db8bf;font-size:12px;margin-top:2px}
+.offer-actions{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin-top:27px}
+.offer-call{color:#d9f9f3;text-decoration:none;font-size:14px;font-weight:900}
+.offer-terms{font-size:10px!important;color:#809ca4!important;line-height:1.6;margin-top:23px;max-width:510px}
+.offer-visual{position:relative;min-height:535px}
+.offer-photo-main{position:absolute;inset:0 54px 74px 0;border-radius:30px;overflow:hidden;background:linear-gradient(135deg,#164c54,#0e2837)}
+.offer-photo-main img,.offer-photo-small img{width:100%;height:100%;object-fit:cover;display:block}
+.offer-photo-main img{position:absolute;inset:0}
+.photo-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,24,34,.03) 30%,rgba(4,24,34,.78) 100%)}
+.photo-caption{position:absolute;left:28px;bottom:27px;right:25px}
+.photo-caption span{font-size:10px;letter-spacing:2px;font-weight:900;color:#6df0da}
+.photo-caption b{display:block;font:800 26px/1.15 Manrope,sans-serif;color:white;max-width:330px;margin-top:8px}
+.offer-photo-small{position:absolute;right:0;bottom:0;width:48%;height:205px;border:7px solid #0a2c3b;border-radius:24px;overflow:hidden;background:#24545a}
+.offer-photo-small:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(4,20,30,.72))}
+.offer-photo-small span{position:absolute;z-index:1;left:17px;bottom:15px;font-size:10px;font-weight:900;letter-spacing:1.3px;color:white}
+.visual-stamp{position:absolute;right:5px;top:34px;width:118px;height:118px;border-radius:50%;background:#4ce2cd;color:#062332;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(9deg);box-shadow:0 15px 45px rgba(0,0,0,.25);border:7px solid #0a2c3b}
+.visual-stamp b{font:900 34px/.95 Manrope;letter-spacing:-2px}
+.visual-stamp small{font-size:8px;line-height:1.3;font-weight:900;letter-spacing:1px;text-align:center;margin-top:4px}
+.visual-note{position:absolute;left:0;bottom:28px;transform:translateX(-18px) rotate(-90deg);transform-origin:left center;color:#8db3b8;font-size:9px;font-weight:900;letter-spacing:2px}
+.visual-note span{color:#4ce2cd}
+@media(max-width:800px){.offers-grid{grid-template-columns:1fr;gap:35px}.offer-visual{min-height:450px}.offer-photo-main{inset:0 35px 60px 0}.offer-photo-small{height:175px}.visual-note{display:none}}
+@media(max-width:600px){.offers{padding:58px 0 66px}.offers-topline{font-size:8px;letter-spacing:1px}.offers-grid{padding-top:30px}.offer-copy h2{font-size:45px;letter-spacing:-2px}.discount-hero strong{font-size:65px}.offer-visual{min-height:340px}.offer-photo-main{inset:0 28px 48px 0;border-radius:22px}.offer-photo-small{height:135px;width:51%;border-width:5px;border-radius:18px}.visual-stamp{width:91px;height:91px;right:0;top:18px;border-width:5px}.visual-stamp b{font-size:27px}.photo-caption{left:18px;bottom:18px}.photo-caption b{font-size:20px}.offer-actions .btn{width:auto}.offer-terms{font-size:9px!important}}
+
 </style>
 </head>
 <body>
@@ -156,20 +201,32 @@ details p{color:#657880;font-size:14px;padding-top:12px}
   <div class="trust-item"><span class="trust-icon">♡</span> Human support, clear communication</div>
  </div></div>
 
- <section class="offers"><div class="container offers-grid">
-  <div class="offer-copy"><div class="section-kicker">Care more. Save more.</div><h2>Everyday pharmacy value, delivered with care.</h2><p>Enjoy thoughtful savings and convenient local service from a pharmacy team rooted in Dehradun.</p>
-   <div class="offer-list">
-    <div class="offer-item"><span class="offer-check">✓</span><div><strong>Minimum 12% discount on eligible medicines*</strong><small>More value on your regular pharmacy needs. Terms and product eligibility apply.</small></div></div>
-    <div class="offer-item"><span class="offer-check">✓</span><div><strong>Free home delivery on qualifying orders*</strong><small>Available above the minimum order value; service area and terms apply.</small></div></div>
-    <div class="offer-item"><span class="offer-check">✓</span><div><strong>Fast, dependable local delivery</strong><small>Prompt service, subject to stock, location and delivery availability.</small></div></div>
+ <section class="offers">
+  <div class="container">
+   <div class="offers-topline"><span>THE CAREMEDX ADVANTAGE</span><span>LOCAL PHARMACY · DEHRADUN</span></div>
+   <div class="offers-grid">
+    <div class="offer-copy">
+     <div class="offer-kicker"><span class="spark">✦</span> MORE CARE. MORE VALUE.</div>
+     <h2>Good health<br>deserves <em>good value.</em></h2>
+     <p class="offer-lead">Everyday pharmacy essentials, thoughtful savings and convenient doorstep support — all from a team that cares.</p>
+     <div class="discount-hero"><strong>12<sup>%</sup></strong><span>MINIMUM DISCOUNT<br><b>ON ELIGIBLE MEDICINES*</b></span></div>
+     <div class="offer-perks">
+      <div class="offer-perk"><span class="perk-icon">⌂</span><div><b>FREE HOME DELIVERY*</b><small>On orders above the qualifying value.</small></div></div>
+      <div class="offer-perk"><span class="perk-icon">↗</span><div><b>FAST LOCAL DELIVERY</b><small>Prompt service across our available delivery areas.</small></div></div>
+      <div class="offer-perk"><span class="perk-icon">♡</span><div><b>CARE YOU CAN COUNT ON</b><small>Personal support from our local pharmacy team.</small></div></div>
+     </div>
+     <div class="offer-actions"><a class="btn btn-primary" href="#contact">Enquire now <span>↗</span></a><a class="offer-call" href="tel:+919286494332">☎ 9286494332</a></div>
+     <p class="offer-terms">*Terms apply. Discount eligibility, minimum order value, delivery charges/coverage and availability are confirmed by our team. Prescription and legal requirements apply.</p>
+    </div>
+    <div class="offer-visual">
+     <div class="offer-photo-main"><img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=85" alt="Healthcare professional providing attentive support" loading="lazy"><div class="photo-shade"></div><div class="photo-caption"><span>CARE THAT FEELS PERSONAL</span><b>Here for your everyday health needs.</b></div></div>
+     <div class="offer-photo-small"><img src="https://cloudfront-us-east-1.images.arcpublishing.com/norstella/KPFQVCW4RJELVG3BEIWLQPYHKY.png" alt="Pharmacy delivery at the doorstep" loading="lazy"><span>DOORSTEP CONVENIENCE</span></div>
+     <div class="visual-stamp"><b>12%</b><small>VALUE<br>STARTS HERE</small></div>
+     <div class="visual-note"><span>✦</span> ROOTED IN DEHRADUN</div>
+    </div>
    </div>
-   <p style="font-size:11px;margin-top:20px;color:#7a8b90">*Offer conditions, eligible products, minimum order value and delivery coverage will be confirmed by our team.</p>
   </div>
-  <div class="offer-photos">
-   <div class="offer-photo"><img src="https://www.getmyrefill.today/assets/images/refill-hero-medicine-access.jpg" alt="Pharmacist assisting a customer at a pharmacy counter" loading="lazy"><span>Personal pharmacy support</span></div>
-   <div class="offer-photo"><img src="https://cloudfront-us-east-1.images.arcpublishing.com/norstella/KPFQVCW4RJELVG3BEIWLQPYHKY.png" alt="Pharmacy team preparing a delivery" loading="lazy"><span>Convenient doorstep delivery</span></div>
-  </div>
- </div></section>
+ </section>
  <section class="section" id="services"><div class="container">
   <div class="section-head"><div class="section-kicker">How we can help</div><h2>Small steps.<br>More clarity.</h2><p class="section-intro">Start with an enquiry. Our team will review your request and guide you on the appropriate next step.</p></div>
   <div class="services-grid">
