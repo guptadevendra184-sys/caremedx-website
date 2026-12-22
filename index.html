@@ -25,7 +25,7 @@ a{color:inherit}
 .nav-links a{color:#d1e0e3;text-decoration:none;font-size:13px;font-weight:700}
 .nav-links a:hover{color:var(--teal)}
 .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;text-decoration:none;font-weight:800;border-radius:999px;padding:14px 21px;transition:.2s ease;cursor:pointer}
-.nav-cta{background:var(--teal);color:var(--ink);font-size:13px}
+.nav-cta{background:var(--teal);color:var(--ink);font-size:13px}.nav-call{color:#fff;text-decoration:none;font-size:13px;font-weight:800;white-space:nowrap}.nav-call:hover{color:var(--teal)}
 .btn-primary{background:var(--teal);color:var(--ink)}
 .btn-secondary{border:1px solid rgba(255,255,255,.28);color:white;background:rgba(255,255,255,.06)}
 .btn-whatsapp{background:var(--green);color:white}
@@ -51,7 +51,7 @@ h1 em{font-style:normal;color:var(--teal)}
 .chip-one{top:48px;left:0}.chip-two{right:-5px;bottom:65px}
 .trust-strip{background:#0c2b39;color:white;border-top:1px solid var(--line)}
 .trust-grid{display:grid;grid-template-columns:repeat(3,1fr);padding:22px 0;gap:20px}
-.trust-item{display:flex;align-items:center;justify-content:center;gap:12px;color:#d5e3e5;font-size:13px;font-weight:700}
+.trust-item{display:flex;align-items:center;justify-content:center;gap:12px;color:#d5e3e5;font-size:13px;font-weight:700}.offers{background:#f4f8f7;padding:76px 0}.offers-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:stretch}.offer-copy{background:#fff;border:1px solid #dceae7;border-radius:25px;padding:34px}.offer-copy h2{font:900 clamp(32px,4vw,46px)/1.08 Manrope,sans-serif;letter-spacing:-1.8px;margin:12px 0}.offer-copy>p{color:#657880}.offer-list{display:grid;gap:13px;margin-top:24px}.offer-item{display:flex;gap:13px;align-items:flex-start}.offer-check{flex:0 0 35px;height:35px;border-radius:11px;background:#def9f2;color:#078d81;display:grid;place-items:center;font-weight:900}.offer-item strong{display:block;font-size:15px;color:#0b2b39}.offer-item small{display:block;color:#6c7e84;font-size:12px;margin-top:2px}.offer-photos{display:grid;grid-template-rows:1fr 1fr;gap:14px;min-height:390px}.offer-photo{position:relative;overflow:hidden;border-radius:22px;min-height:185px;background:#d9e9e5}.offer-photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}.offer-photo:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(4,20,30,.65))}.offer-photo span{position:absolute;z-index:1;left:20px;bottom:15px;color:#fff;font-weight:900;font-size:15px}
 .trust-icon{width:34px;height:34px;border-radius:11px;background:rgba(18,199,176,.13);color:var(--teal);display:grid;place-items:center;font-size:17px}
 .section{padding:94px 0}
 .section-head{max-width:680px;margin-bottom:38px}
@@ -93,7 +93,7 @@ details p{color:#657880;font-size:14px;padding-top:12px}
 .contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:start}
 .contact-section h2{color:white}
 .contact-section .section-intro{color:#b7c9ce}
-.contact-points{display:grid;gap:15px;margin-top:28px}
+.contact-points{display:grid;gap:15px;margin-top:28px}.call-direct{display:inline-flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-size:17px;font-weight:900;margin-top:18px}.call-direct span{color:var(--teal);font-size:20px}
 .contact-point{display:flex;gap:12px;align-items:center;color:#d7e4e6;font-size:14px}
 .contact-point b{width:38px;height:38px;border-radius:12px;background:rgba(18,199,176,.13);display:grid;place-items:center;color:var(--teal)}
 .contact-card{background:#fff;color:var(--ink);border-radius:24px;padding:30px}
@@ -117,8 +117,8 @@ details p{color:#657880;font-size:14px;padding-top:12px}
 .whatsapp-float{position:fixed;right:22px;bottom:22px;z-index:60;background:#15945b;color:white;text-decoration:none;padding:14px 19px;border-radius:999px;font-weight:900;font-size:13px;box-shadow:0 12px 35px rgba(0,0,0,.25);display:flex;align-items:center;gap:9px}
 .whatsapp-float:hover{transform:translateY(-3px)}
 .mobile-menu{display:none}
-@media(max-width:800px){.hero-grid{grid-template-columns:1fr;padding-top:62px;gap:20px}.hero-visual{min-height:300px}.orbit{width:290px}.health-symbol{width:125px;height:125px;font-size:100px}.chip-one{left:5%}.chip-two{right:2%}.legacy-grid,.contact-grid{grid-template-columns:1fr}.coverage-box{align-items:flex-start;flex-direction:column}.nav-links{gap:14px}.nav-links a{font-size:12px}.nav-cta{display:none}}
-@media(max-width:600px){.container{width:min(100% - 32px,1160px)}.nav-wrap{height:68px}.brand{font-size:21px}.brand-mark{width:31px;height:31px}.nav-links a:not(:last-child){display:none}.hero-grid{min-height:0;padding-top:58px;padding-bottom:40px}h1{font-size:54px;letter-spacing:-3px}.hero-copy{font-size:15px}.hero-visual{min-height:275px}.orbit{width:255px}.float-chip{font-size:10px;padding:9px 12px}.chip-one{top:22px}.chip-two{bottom:35px}.trust-grid{grid-template-columns:1fr;padding:17px 0;gap:12px}.trust-item{justify-content:flex-start}.section{padding:68px 0}.services-grid,.process-grid,.faq-list{grid-template-columns:1fr}.service-card{min-height:0}.legacy-grid{gap:28px}.coverage-box{padding:27px}.coverage-box h2{font-size:31px}.contact-card{padding:22px}.enquiry-form{grid-template-columns:1fr}.field.full{grid-column:auto}.footer-top,.footer-bottom{align-items:flex-start;flex-direction:column}.whatsapp-float{right:13px;bottom:13px;padding:12px 15px}.hero-actions .btn{width:100%}}
+@media(max-width:800px){.offers-grid{grid-template-columns:1fr}.offer-photos{grid-template-columns:1fr 1fr;grid-template-rows:1fr;min-height:220px}.offer-photo{min-height:220px}.hero-grid{grid-template-columns:1fr;padding-top:62px;gap:20px}.hero-visual{min-height:300px}.orbit{width:290px}.health-symbol{width:125px;height:125px;font-size:100px}.chip-one{left:5%}.chip-two{right:2%}.legacy-grid,.contact-grid{grid-template-columns:1fr}.coverage-box{align-items:flex-start;flex-direction:column}.nav-links{gap:14px}.nav-links a{font-size:12px}.nav-cta{display:none}}
+@media(max-width:600px){.nav-call{font-size:11px}.offers{padding:55px 0}.offer-copy{padding:24px}.offer-photos{grid-template-columns:1fr;grid-template-rows:190px 190px;min-height:0}.offer-photo{min-height:190px}.container{width:min(100% - 32px,1160px)}.nav-wrap{height:68px}.brand{font-size:21px}.brand-mark{width:31px;height:31px}.nav-links a:not(:last-child){display:none}.hero-grid{min-height:0;padding-top:58px;padding-bottom:40px}h1{font-size:54px;letter-spacing:-3px}.hero-copy{font-size:15px}.hero-visual{min-height:275px}.orbit{width:255px}.float-chip{font-size:10px;padding:9px 12px}.chip-one{top:22px}.chip-two{bottom:35px}.trust-grid{grid-template-columns:1fr;padding:17px 0;gap:12px}.trust-item{justify-content:flex-start}.section{padding:68px 0}.services-grid,.process-grid,.faq-list{grid-template-columns:1fr}.service-card{min-height:0}.legacy-grid{gap:28px}.coverage-box{padding:27px}.coverage-box h2{font-size:31px}.contact-card{padding:22px}.enquiry-form{grid-template-columns:1fr}.field.full{grid-column:auto}.footer-top,.footer-bottom{align-items:flex-start;flex-direction:column}.whatsapp-float{right:13px;bottom:13px;padding:12px 15px}.hero-actions .btn{width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
 </style>
 </head>
@@ -129,7 +129,7 @@ details p{color:#657880;font-size:14px;padding-top:12px}
   <nav class="nav-links" aria-label="Main navigation">
    <a href="#services">Services</a><a href="#how-it-works">How it works</a><a href="#about">About</a><a href="#faq">FAQs</a>
   </nav>
-  <a class="nav-cta" href="#contact">Get in touch ↗</a>
+  <a class="nav-call" href="tel:+919286494332">☎ 9286494332</a><a class="nav-cta" href="#contact">Get in touch ↗</a>
  </div>
 </header>
 <main id="top">
@@ -155,6 +155,21 @@ details p{color:#657880;font-size:14px;padding-top:12px}
   <div class="trust-item"><span class="trust-icon">⌖</span> Connected to Dehradun</div>
   <div class="trust-item"><span class="trust-icon">♡</span> Human support, clear communication</div>
  </div></div>
+
+ <section class="offers"><div class="container offers-grid">
+  <div class="offer-copy"><div class="section-kicker">Care more. Save more.</div><h2>Everyday pharmacy value, delivered with care.</h2><p>Enjoy thoughtful savings and convenient local service from a pharmacy team rooted in Dehradun.</p>
+   <div class="offer-list">
+    <div class="offer-item"><span class="offer-check">✓</span><div><strong>Minimum 12% discount on eligible medicines*</strong><small>More value on your regular pharmacy needs. Terms and product eligibility apply.</small></div></div>
+    <div class="offer-item"><span class="offer-check">✓</span><div><strong>Free home delivery on qualifying orders*</strong><small>Available above the minimum order value; service area and terms apply.</small></div></div>
+    <div class="offer-item"><span class="offer-check">✓</span><div><strong>Fast, dependable local delivery</strong><small>Prompt service, subject to stock, location and delivery availability.</small></div></div>
+   </div>
+   <p style="font-size:11px;margin-top:20px;color:#7a8b90">*Offer conditions, eligible products, minimum order value and delivery coverage will be confirmed by our team.</p>
+  </div>
+  <div class="offer-photos">
+   <div class="offer-photo"><img src="https://www.getmyrefill.today/assets/images/refill-hero-medicine-access.jpg" alt="Pharmacist assisting a customer at a pharmacy counter" loading="lazy"><span>Personal pharmacy support</span></div>
+   <div class="offer-photo"><img src="https://cloudfront-us-east-1.images.arcpublishing.com/norstella/KPFQVCW4RJELVG3BEIWLQPYHKY.png" alt="Pharmacy team preparing a delivery" loading="lazy"><span>Convenient doorstep delivery</span></div>
+  </div>
+ </div></section>
  <section class="section" id="services"><div class="container">
   <div class="section-head"><div class="section-kicker">How we can help</div><h2>Small steps.<br>More clarity.</h2><p class="section-intro">Start with an enquiry. Our team will review your request and guide you on the appropriate next step.</p></div>
   <div class="services-grid">
@@ -191,7 +206,7 @@ details p{color:#657880;font-size:14px;padding-top:12px}
  <section class="section contact-section" id="contact"><div class="container contact-grid">
   <div><div class="section-kicker">Let’s start a conversation</div><h2>Tell us what<br>you need.</h2><p class="section-intro">Fill out a few details and our team will get in touch about your enquiry.</p>
    <div class="contact-points"><div class="contact-point"><b>⌖</b><span>Dehradun, Uttarakhand</span></div><div class="contact-point"><b>◉</b><span>WhatsApp support available</span></div><div class="contact-point"><b>✓</b><span>Enquiry-led assistance</span></div></div>
-   <a class="btn btn-whatsapp" style="margin-top:25px" href="https://wa.me/919286494332?text=Hello%20CareMedX%2C%20I%20have%20an%20enquiry." target="_blank" rel="noopener noreferrer">Chat on WhatsApp ↗</a>
+   <a class="call-direct" href="tel:+919286494332"><span>☎</span> Call us: 9286494332</a><br><a class="btn btn-whatsapp" style="margin-top:18px" href="https://wa.me/919286494332?text=Hello%20CareMedX%2C%20I%20have%20an%20enquiry." target="_blank" rel="noopener noreferrer">Chat on WhatsApp ↗</a>
   </div>
   <div class="contact-card"><h3>Raise an enquiry</h3><p>Fields marked * are required.</p>
    <form class="enquiry-form" id="enquiryForm" method="POST" action="https://script.google.com/macros/s/AKfycbxGv7rJ5r1fCM6G60HO8BWN-yYVRG2VFK-nYZmsSEnl_q81hatrRMy2DauFHnF6qpev/exec" target="submitFrame">
@@ -209,9 +224,9 @@ details p{color:#657880;font-size:14px;padding-top:12px}
  </div></section>
 </main>
 <footer class="site-footer"><div class="container">
- <div class="footer-top"><a class="brand" href="#top"><span class="brand-mark">+</span><span>CareMed<span>X</span></span></a><div class="footer-links"><a href="#services">Services</a><a href="#about">About</a><a href="#faq">FAQs</a><a href="#contact">Contact</a><a href="https://wa.me/919286494332" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a></div></div>
+ <div class="footer-top"><a class="brand" href="#top"><span class="brand-mark">+</span><span>CareMed<span>X</span></span></a><div class="footer-links"><a href="#services">Services</a><a href="#about">About</a><a href="#faq">FAQs</a><a href="#contact">Contact</a><a href="tel:+919286494332">Call 9286494332</a><a href="https://wa.me/919286494332" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a></div></div>
  <p class="footer-disclaimer">This website provides general service information only. It does not offer medical advice, medicine recommendations or online medicine sales. Any medicine supply is subject to applicable law, prescription requirements and licensed pharmacy review.</p>
- <div class="footer-bottom"><span>© 2026 CareMedX. All rights reserved.</span><span>Healthcare, with care.</span></div>
+ <div class="footer-bottom"><span>© 2026 CareMedX. All rights reserved. · <a href="tel:+919286494332" style="color:#c2d1d5;text-decoration:none">Call 9286494332</a></span><span>Healthcare, with care.</span></div>
 </div></footer>
 <a class="whatsapp-float" href="https://wa.me/919286494332?text=Hello%20CareMedX%2C%20I%20have%20an%20enquiry." target="_blank" rel="noopener noreferrer" aria-label="Chat with CareMedX on WhatsApp">◉ WhatsApp us</a>
 <script>
