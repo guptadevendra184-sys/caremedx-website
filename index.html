@@ -3,120 +3,217 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CareMedX | Healthcare with Care</title>
-<meta name="description" content="CareMedX - thoughtful pharmacy support in Dehradun.">
+<meta name="theme-color" content="#071d2b">
+<title>CareMedX | Healthcare, with care.</title>
+<meta name="description" content="A simpler way to connect with pharmacy support in Dehradun. Raise an enquiry or chat with CareMedX on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
+:root{--ink:#071d2b;--ink2:#0d2c3b;--teal:#12c7b0;--mint:#c9fff2;--paper:#f4f8f7;--muted:#a8bbc2;--line:rgba(255,255,255,.13);--white:#fff;--green:#15945b}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;background:#f7fbfa;color:#102b3a;line-height:1.6}
-header{height:80px;display:flex;align-items:center;justify-content:space-between;max-width:1100px;margin:auto;padding:0 22px}
-.logo{font-size:27px;font-weight:800;color:#102b3a}
-.logo span{color:#0b9b91}
-.logo b{background:#0b9b91;color:white;padding:3px 10px;border-radius:10px;margin-right:8px}
-nav a{margin-left:20px;text-decoration:none;color:#526875;font-size:14px}\n.btn-whatsapp{background:#168b55;margin-left:10px}\n.whatsapp-float{position:fixed;right:22px;bottom:22px;z-index:20;background:#168b55;color:white;text-decoration:none;padding:14px 20px;border-radius:999px;font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.18)}\n.whatsapp-float:hover,.btn-whatsapp:hover{background:#106d42}
-.hero{max-width:1100px;margin:auto;padding:85px 22px;display:flex;align-items:center;justify-content:space-between;gap:35px}
-.hero-text{max-width:570px}
-.tag{color:#0b9b91;font-weight:bold;letter-spacing:2px;font-size:13px}
-h1{font-size:65px;line-height:1.08;margin:20px 0;letter-spacing:-2px}
-h1 span{color:#0b9b91}
-p{color:#607481}
-.hero p{font-size:18px}
-.btn{display:inline-block;background:#102b3a;color:white;text-decoration:none;padding:14px 24px;border-radius:30px;margin-top:25px;border:0;cursor:pointer;font-size:15px}
-.art{width:340px;height:340px;border-radius:50%;background:linear-gradient(135deg,#dff5f0,#bce9e1);display:grid;place-items:center;flex-shrink:0}
-.cross{font-size:170px;color:#0b9b91;font-weight:300}
-section{padding:70px 22px}
-.white{background:white}
-.inner{max-width:1050px;margin:auto}
-h2{font-size:38px;margin:12px 0 30px}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.card{padding:26px;border:1px solid #e3eceb;border-radius:20px;background:#fff}
-.card h3{margin:12px 0}
-.card p{font-size:15px}
-.number{color:#0b9b91;font-weight:bold}
-.about{background:#102b3a;color:white;border-radius:25px;padding:40px}
-.about p{color:#c2d0d6}
-.contact{background:#dff5f0;border-radius:25px;padding:40px}
-.enquiry-form{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:'DM Sans',Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
+a{color:inherit}
+.container{width:min(1160px,calc(100% - 44px));margin:auto}
+.site-header{position:sticky;top:0;z-index:50;background:rgba(7,29,43,.94);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.nav-wrap{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:inline-flex;align-items:center;gap:10px;color:white;text-decoration:none;font:900 24px Manrope,sans-serif;letter-spacing:-1.2px}
+.brand-mark{width:35px;height:35px;border-radius:11px;background:var(--teal);color:var(--ink);display:grid;place-items:center;font-size:27px;line-height:1}
+.brand span span{color:var(--teal)}
+.nav-links{display:flex;align-items:center;gap:28px}
+.nav-links a{color:#d1e0e3;text-decoration:none;font-size:13px;font-weight:700}
+.nav-links a:hover{color:var(--teal)}
+.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;text-decoration:none;font-weight:800;border-radius:999px;padding:14px 21px;transition:.2s ease;cursor:pointer}
+.nav-cta{background:var(--teal);color:var(--ink);font-size:13px}
+.btn-primary{background:var(--teal);color:var(--ink)}
+.btn-secondary{border:1px solid rgba(255,255,255,.28);color:white;background:rgba(255,255,255,.06)}
+.btn-whatsapp{background:var(--green);color:white}
+.btn:hover,.nav-cta:hover{transform:translateY(-2px);filter:brightness(1.06)}
+.hero{background:radial-gradient(ellipse at 80% 28%,rgba(18,199,176,.19),transparent 34%),linear-gradient(135deg,#071d2b 0%,#0a2938 62%,#0c3b45 100%);color:white;overflow:hidden;position:relative}
+.hero:after{content:"";position:absolute;width:480px;height:480px;border:1px solid rgba(18,199,176,.18);border-radius:50%;right:-160px;bottom:-270px;box-shadow:0 0 0 45px rgba(18,199,176,.035),0 0 0 90px rgba(18,199,176,.025)}
+.hero-grid{min-height:590px;display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:45px;padding-top:70px;padding-bottom:75px;position:relative;z-index:1}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--teal);font-size:11px;font-weight:900;letter-spacing:2.4px;text-transform:uppercase}
+.eyebrow:before{content:"";width:25px;height:2px;background:var(--teal)}
+h1,h2,h3{font-family:Manrope,'DM Sans',sans-serif}
+h1{font-size:clamp(48px,6.6vw,82px);line-height:.99;letter-spacing:-4.5px;margin:22px 0 24px;font-weight:900}
+h1 em{font-style:normal;color:var(--teal)}
+.hero-copy{max-width:560px;color:#c0d0d5;font-size:17px;line-height:1.8}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.hero-note{margin-top:22px;color:#91a9b1;font-size:12px}
+.hero-visual{min-height:390px;display:grid;place-items:center;position:relative}
+.orbit{width:min(390px,90%);aspect-ratio:1;border-radius:50%;border:1px solid rgba(18,199,176,.35);display:grid;place-items:center;position:relative;background:radial-gradient(circle,rgba(18,199,176,.13),rgba(18,199,176,.025) 55%,transparent 56%)}
+.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(18,199,176,.18);border-radius:50%;inset:25px}
+.orbit:after{inset:55px;border-style:dashed}
+.health-symbol{width:155px;height:155px;border-radius:42px;background:linear-gradient(145deg,#19ddc2,#0c988f);display:grid;place-items:center;color:#062534;font:300 125px Arial;box-shadow:0 25px 90px rgba(18,199,176,.22);transform:rotate(-8deg)}
+.float-chip{position:absolute;background:#102f3e;border:1px solid rgba(255,255,255,.13);border-radius:15px;padding:12px 16px;color:white;box-shadow:0 14px 35px rgba(0,0,0,.2);font-size:12px;font-weight:800}
+.float-chip small{display:block;color:#9cb2ba;font-weight:500;font-size:10px}
+.chip-one{top:48px;left:0}.chip-two{right:-5px;bottom:65px}
+.trust-strip{background:#0c2b39;color:white;border-top:1px solid var(--line)}
+.trust-grid{display:grid;grid-template-columns:repeat(3,1fr);padding:22px 0;gap:20px}
+.trust-item{display:flex;align-items:center;justify-content:center;gap:12px;color:#d5e3e5;font-size:13px;font-weight:700}
+.trust-icon{width:34px;height:34px;border-radius:11px;background:rgba(18,199,176,.13);color:var(--teal);display:grid;place-items:center;font-size:17px}
+.section{padding:94px 0}
+.section-head{max-width:680px;margin-bottom:38px}
+.section-kicker{color:#078d81;font-size:11px;letter-spacing:2.2px;font-weight:900;text-transform:uppercase}
+.section h2{font-size:clamp(34px,4.5vw,53px);line-height:1.08;letter-spacing:-2px;margin:12px 0 15px;font-weight:900}
+.section-intro{color:#647780;font-size:16px;max-width:620px}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.service-card{background:white;border:1px solid #e2ecea;border-radius:22px;padding:28px;min-height:235px;transition:.25s}
+.service-card:hover{transform:translateY(-6px);box-shadow:0 20px 45px rgba(7,29,43,.09);border-color:#a7e9df}
+.service-icon{width:48px;height:48px;border-radius:15px;background:#e0faf4;color:#078d81;display:grid;place-items:center;font-size:23px;margin-bottom:22px}
+.service-card .num{font-size:10px;letter-spacing:1.7px;color:#0a9d90;font-weight:900}
+.service-card h3{font-size:20px;margin:8px 0}
+.service-card p{font-size:14px;color:#6b7d84}
+.process{background:#e8f4f1}
+.process-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:38px}
+.process-step{border-top:2px solid #9bded3;padding:22px 12px 0 0}
+.process-step strong{font:900 38px Manrope;color:#0b9d90}
+.process-step h3{font-size:19px;margin:8px 0}
+.process-step p{font-size:14px;color:#62757c;max-width:290px}
+.legacy{background:#071d2b;color:white;position:relative;overflow:hidden}
+.legacy-grid{display:grid;grid-template-columns:1fr .8fr;align-items:center;gap:55px}
+.legacy h2{color:white}
+.legacy p{color:#b4c7cd;font-size:16px;max-width:620px}
+.legacy-panel{border:1px solid rgba(18,199,176,.3);background:linear-gradient(145deg,rgba(18,199,176,.12),rgba(255,255,255,.025));border-radius:25px;padding:30px}
+.legacy-panel .big-plus{font-size:70px;line-height:1;color:var(--teal);font-weight:300}
+.legacy-panel h3{font-size:22px;margin:12px 0}
+.legacy-panel p{font-size:13px}
+.coverage{background:white}
+.coverage-box{background:#0c2b39;color:white;border-radius:26px;padding:38px;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.coverage-box h2{font-size:38px;letter-spacing:-1.5px;margin:8px 0}
+.coverage-box p{color:#b5c9ce;max-width:570px}
+.faq-list{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+details{background:white;border:1px solid #e0eae8;border-radius:15px;padding:19px 21px}
+summary{cursor:pointer;font-weight:800;list-style:none;display:flex;justify-content:space-between;gap:15px}
+summary:after{content:"+";color:#078d81;font-size:20px;line-height:1}
+details[open] summary:after{content:"−"}
+details p{color:#657880;font-size:14px;padding-top:12px}
+.contact-section{background:#071d2b;color:white}
+.contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:start}
+.contact-section h2{color:white}
+.contact-section .section-intro{color:#b7c9ce}
+.contact-points{display:grid;gap:15px;margin-top:28px}
+.contact-point{display:flex;gap:12px;align-items:center;color:#d7e4e6;font-size:14px}
+.contact-point b{width:38px;height:38px;border-radius:12px;background:rgba(18,199,176,.13);display:grid;place-items:center;color:var(--teal)}
+.contact-card{background:#fff;color:var(--ink);border-radius:24px;padding:30px}
+.contact-card h3{font-size:24px;margin-bottom:5px}
+.contact-card>p{font-size:13px;color:#687b82}
+.enquiry-form{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:22px}
 .field{display:flex;flex-direction:column;gap:7px}
 .field.full{grid-column:1/-1}
-.field label{font-weight:700;font-size:14px;color:#244454}
-.field input,.field select{width:100%;padding:13px 14px;border:1px solid #c8d9d7;border-radius:10px;background:white;color:#102b3a;font:inherit}
-.field input:focus,.field select:focus{outline:2px solid #0b9b91;border-color:#0b9b91}
-.form-note{font-size:13px;margin-top:14px;color:#526875}
-#formStatus{margin-top:16px;font-weight:700;color:#0b766e}
-footer{padding:35px 22px;max-width:1050px;margin:auto;font-size:13px;color:#607481}
-@media(max-width:700px){
-nav{display:none}.hero{padding:55px 22px;display:block}
-h1{font-size:51px}.art{width:230px;height:230px;margin:45px auto 0}
-.cross{font-size:120px}.cards{grid-template-columns:1fr}
-h2{font-size:31px}.about,.contact{padding:27px}
-.enquiry-form{grid-template-columns:1fr}
-}
+.field label{font-size:12px;font-weight:900;color:#28424d}
+.field input,.field select{width:100%;padding:13px 14px;border:1px solid #d6e2e0;border-radius:11px;background:#f9fcfb;color:#102b3a;font:inherit;font-size:14px}
+.field input:focus,.field select:focus{outline:3px solid rgba(18,199,176,.2);border-color:#0b9d90}
+.field .btn{width:100%;font:inherit}
+.form-note{font-size:11px!important;color:#72848a!important;margin-top:15px}
+#formStatus{margin-top:13px;font-size:13px;font-weight:800;color:#087d72}
+.site-footer{background:#04141e;color:#91a6ae;padding:35px 0 25px}
+.footer-top{display:flex;align-items:center;justify-content:space-between;gap:25px;padding-bottom:25px;border-bottom:1px solid rgba(255,255,255,.1)}
+.footer-links{display:flex;gap:20px;flex-wrap:wrap}
+.footer-links a{color:#c2d1d5;text-decoration:none;font-size:12px}
+.footer-bottom{display:flex;justify-content:space-between;gap:20px;padding-top:20px;font-size:11px}
+.footer-disclaimer{max-width:760px;margin-top:16px;font-size:11px;color:#718891}
+.whatsapp-float{position:fixed;right:22px;bottom:22px;z-index:60;background:#15945b;color:white;text-decoration:none;padding:14px 19px;border-radius:999px;font-weight:900;font-size:13px;box-shadow:0 12px 35px rgba(0,0,0,.25);display:flex;align-items:center;gap:9px}
+.whatsapp-float:hover{transform:translateY(-3px)}
+.mobile-menu{display:none}
+@media(max-width:800px){.hero-grid{grid-template-columns:1fr;padding-top:62px;gap:20px}.hero-visual{min-height:300px}.orbit{width:290px}.health-symbol{width:125px;height:125px;font-size:100px}.chip-one{left:5%}.chip-two{right:2%}.legacy-grid,.contact-grid{grid-template-columns:1fr}.coverage-box{align-items:flex-start;flex-direction:column}.nav-links{gap:14px}.nav-links a{font-size:12px}.nav-cta{display:none}}
+@media(max-width:600px){.container{width:min(100% - 32px,1160px)}.nav-wrap{height:68px}.brand{font-size:21px}.brand-mark{width:31px;height:31px}.nav-links a:not(:last-child){display:none}.hero-grid{min-height:0;padding-top:58px;padding-bottom:40px}h1{font-size:54px;letter-spacing:-3px}.hero-copy{font-size:15px}.hero-visual{min-height:275px}.orbit{width:255px}.float-chip{font-size:10px;padding:9px 12px}.chip-one{top:22px}.chip-two{bottom:35px}.trust-grid{grid-template-columns:1fr;padding:17px 0;gap:12px}.trust-item{justify-content:flex-start}.section{padding:68px 0}.services-grid,.process-grid,.faq-list{grid-template-columns:1fr}.service-card{min-height:0}.legacy-grid{gap:28px}.coverage-box{padding:27px}.coverage-box h2{font-size:31px}.contact-card{padding:22px}.enquiry-form{grid-template-columns:1fr}.field.full{grid-column:auto}.footer-top,.footer-bottom{align-items:flex-start;flex-direction:column}.whatsapp-float{right:13px;bottom:13px;padding:12px 15px}.hero-actions .btn{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
 </style>
 </head>
 <body>
-<header>
-<div class="logo"><b>+</b>CareMed<span>X</span></div>
-<nav><a href="#about">About</a><a href="#services">Our Approach</a><a href="#contact">Enquiry</a></nav>
+<header class="site-header">
+ <div class="container nav-wrap">
+  <a class="brand" href="#top" aria-label="CareMedX home"><span class="brand-mark">+</span><span>CareMed<span>X</span></span></a>
+  <nav class="nav-links" aria-label="Main navigation">
+   <a href="#services">Services</a><a href="#how-it-works">How it works</a><a href="#about">About</a><a href="#faq">FAQs</a>
+  </nav>
+  <a class="nav-cta" href="#contact">Get in touch ↗</a>
+ </div>
 </header>
-<main>
-<div class="hero">
-<div class="hero-text">
-<div class="tag">CARE THAT COMES CLOSER</div>
-<h1>Healthcare,<br><span>with care.</span></h1>
-<p>A thoughtful way to access pharmacy support in Dehradun — built around trust, clear communication and dependable service.</p>
-<a class="btn" href="#contact">Raise an Enquiry →</a>\n<a class="btn btn-whatsapp" href="https://wa.me/919286494332?text=Hello%20CareMedX%2C%20I%20have%20an%20enquiry." target="_blank" rel="noopener noreferrer">WhatsApp Us</a>
-</div>
-<div class="art"><div class="cross">+</div></div>
-</div>
-<section class="white" id="services">
-<div class="inner">
-<div class="tag">A SIMPLER EXPERIENCE</div>
-<h2>Thoughtful support at every step.</h2>
-<div class="cards">
-<div class="card"><div class="number">01 / CONNECT</div><h3>Raise an enquiry</h3><p>Share your contact details and our team will get back to you.</p></div>
-<div class="card"><div class="number">02 / REVIEW</div><h3>Careful review</h3><p>Medicine-related requests follow the appropriate licensed pharmacy process.</p></div>
-<div class="card"><div class="number">03 / SUPPORT</div><h3>Personal assistance</h3><p>Our team will discuss availability and suitable next steps with you.</p></div>
-</div>
-</div>
-</section>
-<section id="about">
-<div class="inner about">
-<div class="tag">ROOTED IN EXPERIENCE</div>
-<h2>Experience you can trust.</h2>
-<p>CareMedX is a new healthcare service initiative informed by decades of family pharmacy experience in Dehradun. Our focus is to make access more convenient while keeping care, responsibility and trust at the centre.</p>
-</div>
-</section>
-<section class="white">
-<div class="inner">
-<div class="tag">OUR STARTING POINT</div>
-<h2>Dehradun.</h2>
-<p>Service availability and delivery coverage are confirmed individually. Please contact us before relying on any delivery arrangement.</p>
-</div>
-</section>
-<section id="contact">
-<div class="inner contact">
-<div class="tag">WE'RE HERE TO HELP</div>
-<h2>Raise an enquiry.</h2>
-<p>Fill in the form below, or contact our team directly on WhatsApp.</p>\n<a class="btn btn-whatsapp" href="https://wa.me/919286494332?text=Hello%20CareMedX%2C%20I%20have%20an%20enquiry." target="_blank" rel="noopener noreferrer">Chat with us on WhatsApp</a>
-<form class="enquiry-form" id="enquiryForm" method="POST" action="https://script.google.com/macros/s/AKfycbxGv7rJ5r1fCM6G60HO8BWN-yYVRG2VFK-nYZmsSEnl_q81hatrRMy2DauFHnF6qpev/exec" target="submitFrame">
-<div class="field"><label for="name">Full Name *</label><input id="name" name="name" type="text" maxlength="80" autocomplete="name" required></div>
-<div class="field"><label for="mobile">Mobile Number *</label><input id="mobile" name="mobile" type="tel" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="10-digit mobile number" autocomplete="tel-national" required></div>
-<div class="field"><label for="area">Area *</label><input id="area" name="area" type="text" maxlength="80" required></div>
-<div class="field"><label for="pincode">Pincode *</label><input id="pincode" name="pincode" type="text" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" required></div>
-<div class="field"><label for="category">Enquiry Category *</label><select id="category" name="category" required><option value="">Select a category</option><option>Medicine Availability Enquiry</option><option>Prescription-related Enquiry</option><option>Delivery Enquiry</option><option>General Healthcare Enquiry</option><option>Other</option></select></div>
-<div class="field full"><button class="btn" id="submitButton" type="submit">Submit Enquiry</button></div>
-</form>
-<iframe name="submitFrame" id="submitFrame" title="Enquiry submission" style="display:none"></iframe>
-<p class="form-note">Please do not enter medical history, diagnoses, medicine lists or upload prescriptions through this form. Submitting this form allows CareMedX to contact you about this enquiry; it does not sign you up for marketing messages.</p>
-<p id="formStatus" role="status" aria-live="polite"></p>
-</div>
-</section>
+<main id="top">
+ <section class="hero">
+  <div class="container hero-grid">
+   <div>
+    <div class="eyebrow">Care that comes closer · Dehradun</div>
+    <h1>Healthcare,<br><em>without the</em><br>runaround.</h1>
+    <p class="hero-copy">A simpler way to connect with pharmacy support. Tell us what you need, and our team will help you understand the next step — with care, clarity and a human touch.</p>
+    <div class="hero-actions">
+     <a class="btn btn-primary" href="#contact">Raise an enquiry <span>↗</span></a>
+     <a class="btn btn-secondary" href="https://wa.me/919286494332?text=Hello%20CareMedX%2C%20I%20have%20an%20enquiry." target="_blank" rel="noopener noreferrer">WhatsApp us ↗</a>
+    </div>
+    <p class="hero-note">No online checkout. Just a clear way to reach our team.</p>
+   </div>
+   <div class="hero-visual" aria-hidden="true">
+    <div class="orbit"><div class="health-symbol">+</div><div class="float-chip chip-one">CARE, FIRST<small>People before process</small></div><div class="float-chip chip-two">LOCAL SUPPORT<small>Rooted in Dehradun</small></div></div>
+   </div>
+  </div>
+ </section>
+ <div class="trust-strip"><div class="container trust-grid">
+  <div class="trust-item"><span class="trust-icon">✦</span> Decades of family pharmacy experience</div>
+  <div class="trust-item"><span class="trust-icon">⌖</span> Connected to Dehradun</div>
+  <div class="trust-item"><span class="trust-icon">♡</span> Human support, clear communication</div>
+ </div></div>
+ <section class="section" id="services"><div class="container">
+  <div class="section-head"><div class="section-kicker">How we can help</div><h2>Small steps.<br>More clarity.</h2><p class="section-intro">Start with an enquiry. Our team will review your request and guide you on the appropriate next step.</p></div>
+  <div class="services-grid">
+   <article class="service-card"><div class="service-icon">✚</div><div class="num">01 / AVAILABILITY</div><h3>Medicine availability</h3><p>Ask our team about medicine availability. Any supply is subject to applicable requirements and pharmacy review.</p></article>
+   <article class="service-card"><div class="service-icon">▤</div><div class="num">02 / PRESCRIPTION</div><h3>Prescription-related help</h3><p>Connect with the team about the appropriate process for prescription-related enquiries.</p></article>
+   <article class="service-card"><div class="service-icon">➜</div><div class="num">03 / DELIVERY</div><h3>Delivery enquiries</h3><p>Ask about delivery availability in your area. Coverage and arrangements are confirmed individually.</p></article>
+  </div>
+ </div></section>
+ <section class="section process" id="how-it-works"><div class="container">
+  <div class="section-head"><div class="section-kicker">Simple by design</div><h2>Here’s how it works.</h2><p class="section-intro">A straightforward process that starts with a conversation — not a complicated checkout.</p></div>
+  <div class="process-grid">
+   <div class="process-step"><strong>01</strong><h3>Send an enquiry</h3><p>Share your name, contact details and the type of help you need.</p></div>
+   <div class="process-step"><strong>02</strong><h3>Our team reviews it</h3><p>We review your enquiry and determine the appropriate next step.</p></div>
+   <div class="process-step"><strong>03</strong><h3>Get a response</h3><p>Our team contacts you to discuss availability, process and support.</p></div>
+  </div>
+ </div></section>
+ <section class="section legacy" id="about"><div class="container legacy-grid">
+  <div><div class="section-kicker">Rooted in experience</div><h2>Local roots.<br>A more thoughtful way forward.</h2><p>CareMedX is a healthcare service initiative informed by decades of family pharmacy experience in Dehradun. We’re bringing that local understanding into a simpler digital experience — while keeping responsibility, trust and personal support at the centre.</p></div>
+  <div class="legacy-panel"><div class="big-plus">+</div><h3>Healthcare, with care.</h3><p>We believe getting in touch should feel simple, clear and human. That’s the experience we’re working to build, one enquiry at a time.</p></div>
+ </div></section>
+ <section class="section coverage"><div class="container"><div class="coverage-box">
+  <div><div class="eyebrow">Our starting point</div><h2>Dehradun, Uttarakhand.</h2><p>Have a question about service availability in your area? Send us an enquiry or reach out directly. Our team will confirm the details with you.</p></div>
+  <a class="btn btn-primary" href="https://wa.me/919286494332?text=Hello%20CareMedX%2C%20I%20want%20to%20ask%20about%20service%20availability." target="_blank" rel="noopener noreferrer">Ask on WhatsApp ↗</a>
+ </div></div></section>
+ <section class="section" id="faq"><div class="container">
+  <div class="section-head"><div class="section-kicker">Good to know</div><h2>Frequently asked questions.</h2></div>
+  <div class="faq-list">
+   <details><summary>Can I order medicines directly on this website?</summary><p>No. This website is for enquiries only. Our team will discuss the appropriate process with you. Any medicine supply is subject to applicable law, prescription requirements and licensed pharmacy review.</p></details>
+   <details><summary>Do you offer home delivery?</summary><p>You can send a delivery enquiry. Coverage, availability and arrangements are confirmed individually by our team.</p></details>
+   <details><summary>How can I contact CareMedX?</summary><p>You can submit the enquiry form on this page or use the WhatsApp button to start a conversation with our team.</p></details>
+   <details><summary>Can I upload a prescription here?</summary><p>Please do not upload prescriptions or share medical history through this website form. Our team can guide you on the appropriate process if your enquiry is prescription-related.</p></details>
+  </div>
+ </div></section>
+ <section class="section contact-section" id="contact"><div class="container contact-grid">
+  <div><div class="section-kicker">Let’s start a conversation</div><h2>Tell us what<br>you need.</h2><p class="section-intro">Fill out a few details and our team will get in touch about your enquiry.</p>
+   <div class="contact-points"><div class="contact-point"><b>⌖</b><span>Dehradun, Uttarakhand</span></div><div class="contact-point"><b>◉</b><span>WhatsApp support available</span></div><div class="contact-point"><b>✓</b><span>Enquiry-led assistance</span></div></div>
+   <a class="btn btn-whatsapp" style="margin-top:25px" href="https://wa.me/919286494332?text=Hello%20CareMedX%2C%20I%20have%20an%20enquiry." target="_blank" rel="noopener noreferrer">Chat on WhatsApp ↗</a>
+  </div>
+  <div class="contact-card"><h3>Raise an enquiry</h3><p>Fields marked * are required.</p>
+   <form class="enquiry-form" id="enquiryForm" method="POST" action="https://script.google.com/macros/s/AKfycbxGv7rJ5r1fCM6G60HO8BWN-yYVRG2VFK-nYZmsSEnl_q81hatrRMy2DauFHnF6qpev/exec" target="submitFrame">
+    <div class="field"><label for="name">Full name *</label><input id="name" name="name" type="text" maxlength="80" autocomplete="name" required></div>
+    <div class="field"><label for="mobile">Mobile number *</label><input id="mobile" name="mobile" type="tel" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="10-digit mobile number" autocomplete="tel-national" required></div>
+    <div class="field"><label for="area">Area *</label><input id="area" name="area" type="text" maxlength="80" required></div>
+    <div class="field"><label for="pincode">Pincode *</label><input id="pincode" name="pincode" type="text" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" required></div>
+    <div class="field full"><label for="category">Enquiry category *</label><select id="category" name="category" required><option value="">Choose a category</option><option>Medicine Availability Enquiry</option><option>Prescription-related Enquiry</option><option>Delivery Enquiry</option><option>General Healthcare Enquiry</option><option>Other</option></select></div>
+    <div class="field full"><button class="btn btn-primary" id="submitButton" type="submit">Submit enquiry ↗</button></div>
+   </form>
+   <iframe name="submitFrame" id="submitFrame" title="Enquiry submission" style="display:none"></iframe>
+   <p class="form-note">Please do not enter medical history, diagnoses, medicine lists or upload prescriptions through this form. Submitting allows CareMedX to contact you about this enquiry; it does not sign you up for marketing messages.</p>
+   <p id="formStatus" role="status" aria-live="polite"></p>
+  </div>
+ </div></section>
 </main>
-<footer>
-<div class="logo">CareMed<span>X</span></div>
-<p style="margin-top:12px">This website provides general service information only. It does not offer medical advice, medicine recommendations or online medicine sales. Any medicine supply is subject to applicable law, prescription requirements and licensed pharmacy review.</p>
-<p style="margin-top:18px">© 2026 CareMedX. All rights reserved.</p>
-</footer>
+<footer class="site-footer"><div class="container">
+ <div class="footer-top"><a class="brand" href="#top"><span class="brand-mark">+</span><span>CareMed<span>X</span></span></a><div class="footer-links"><a href="#services">Services</a><a href="#about">About</a><a href="#faq">FAQs</a><a href="#contact">Contact</a><a href="https://wa.me/919286494332" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a></div></div>
+ <p class="footer-disclaimer">This website provides general service information only. It does not offer medical advice, medicine recommendations or online medicine sales. Any medicine supply is subject to applicable law, prescription requirements and licensed pharmacy review.</p>
+ <div class="footer-bottom"><span>© 2026 CareMedX. All rights reserved.</span><span>Healthcare, with care.</span></div>
+</div></footer>
+<a class="whatsapp-float" href="https://wa.me/919286494332?text=Hello%20CareMedX%2C%20I%20have%20an%20enquiry." target="_blank" rel="noopener noreferrer" aria-label="Chat with CareMedX on WhatsApp">◉ WhatsApp us</a>
 <script>
 (function(){
  const form=document.getElementById('enquiryForm');
@@ -135,7 +232,7 @@ h2{font-size:31px}.about,.contact{padding:27px}
    status.textContent='Thank you. Your enquiry has been submitted. Our team will contact you shortly.';
    form.reset();
    button.disabled=false;
-   button.textContent='Submit Enquiry';
+   button.textContent='Submit enquiry ↗';
    submitted=false;
  });
 })();
