@@ -165,6 +165,18 @@ details p{color:#657880;font-size:14px;padding-top:12px}
 @media(max-width:800px){.offers-grid{grid-template-columns:1fr;gap:35px}.offer-visual{min-height:450px}.offer-photo-main{inset:0 35px 60px 0}.offer-photo-small{height:175px}.visual-note{display:none}}
 @media(max-width:600px){.offers{padding:58px 0 66px}.offers-topline{font-size:8px;letter-spacing:1px}.offers-grid{padding-top:30px}.offer-copy h2{font-size:45px;letter-spacing:-2px}.discount-hero strong{font-size:65px}.offer-visual{min-height:340px}.offer-photo-main{inset:0 28px 48px 0;border-radius:22px}.offer-photo-small{height:135px;width:51%;border-width:5px;border-radius:18px}.visual-stamp{width:91px;height:91px;right:0;top:18px;border-width:5px}.visual-stamp b{font-size:27px}.photo-caption{left:18px;bottom:18px}.photo-caption b{font-size:20px}.offer-actions .btn{width:auto}.offer-terms{font-size:9px!important}}
 
+
+/* Reworked service-benefit strip */
+.trust-strip{background:#fff;color:var(--ink);border-top:1px solid #e2eeeb;border-bottom:1px solid #e2eeeb}
+.trust-grid{display:grid;grid-template-columns:repeat(3,1fr);padding:18px 0;gap:14px}
+.trust-item{display:flex;align-items:center;justify-content:center;gap:12px;color:var(--ink);font-size:12px;font-weight:700;padding:10px 14px;border-right:1px solid #e4eeeb}
+.trust-item:last-child{border-right:0}
+.trust-item>span:last-child{display:block}
+.trust-item b{display:block;font-size:11px;letter-spacing:.7px;color:#0b3441}
+.trust-item small{display:block;color:#74868b;font-size:11px;font-weight:500;margin-top:2px}
+.trust-icon{width:40px;height:40px;flex:0 0 40px;border-radius:13px;background:#e1faf4;color:#078d81;display:grid;place-items:center;font-size:19px;font-weight:900}
+@media(max-width:600px){.trust-grid{grid-template-columns:1fr;gap:0;padding:10px 0}.trust-item{justify-content:flex-start;border-right:0;border-bottom:1px solid #e7efed;padding:12px 8px}.trust-item:last-child{border-bottom:0}}
+
 </style>
 </head>
 <body>
@@ -195,11 +207,11 @@ details p{color:#657880;font-size:14px;padding-top:12px}
    </div>
   </div>
  </section>
- <div class="trust-strip"><div class="container trust-grid">
-  <div class="trust-item"><span class="trust-icon">✦</span> Decades of family pharmacy experience</div>
-  <div class="trust-item"><span class="trust-icon">⌖</span> Connected to Dehradun</div>
-  <div class="trust-item"><span class="trust-icon">♡</span> Human support, clear communication</div>
- </div></div>
+ <section class="trust-strip" aria-label="CareMedX service highlights"><div class="container trust-grid">
+  <div class="trust-item"><span class="trust-icon">%</span><span><b>12% MINIMUM DISCOUNT*</b><small>On eligible medicines</small></span></div>
+  <div class="trust-item"><span class="trust-icon">⌂</span><span><b>FREE HOME DELIVERY*</b><small>On qualifying order values</small></span></div>
+  <div class="trust-item"><span class="trust-icon">↗</span><span><b>QUICK LOCAL SERVICE</b><small>Delivery subject to availability</small></span></div>
+ </div></section>
 
  <section class="offers">
   <div class="container">
